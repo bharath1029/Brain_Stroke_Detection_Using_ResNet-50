@@ -1,0 +1,114 @@
+/* Center container */
+.upload-container {
+  height: 55vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass card */
+.upload-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  padding: 50px;
+  border-radius: 18px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+  color: white;
+}
+
+/* Heading */
+.upload-card h1 {
+  margin-bottom: 25px;
+}
+
+/* Upload area */
+.file-upload {
+  display: block;
+  border: 2px dashed #4da6ff;
+  padding: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.file-upload:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.file-upload input {
+  display: none;
+}
+
+/* Button */
+.predict-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg,#1e90ff,#0066ff);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.predict-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Result */
+.result-card {
+  width: 420px;
+  padding: 20px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+  color: white;
+  text-align: center;
+}
+
+.heatmap-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(37,99,235,0.3);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.spinner {
+  margin: 20px auto;
+  width: 50px;
+  height: 50px;
+  border: 5px solid rgba(255,255,255,0.3);
+  border-top: 5px solid #1e90ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* NEW FLEX WRAPPER */
+.main-wrapper {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}

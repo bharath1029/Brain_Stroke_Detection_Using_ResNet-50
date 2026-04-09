@@ -1,0 +1,154 @@
+.history-page {
+  min-height: 100vh;
+  padding: 80px 50px;
+  background: radial-gradient(circle at top, #1e3a8a, #0f172a);
+  color: white;
+}
+
+.history-wrapper {
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* 🔥 TITLE */
+.history-title {
+  text-align: center;
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.history-subtitle {
+  text-align: center;
+  color: #cbd5e1;
+  margin-bottom: 50px;
+  font-size: 17px;
+}
+
+/* 🔄 LOADING / EMPTY */
+.history-loading,
+.history-empty {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 18px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.45);
+}
+
+/* 🧠 GRID */
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* 💎 CARD */
+.history-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.35s ease;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+}
+
+/* 🔥 HOVER EFFECT */
+.history-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+}
+
+/* 🌈 GLOW BORDER */
+.history-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 1px;
+  background: linear-gradient(120deg, #38bdf8, #22c55e, #6366f1);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.history-card:hover::before {
+  opacity: 1;
+}
+
+/* 🖼 IMAGE */
+.history-image-box {
+  overflow: hidden;
+}
+
+.history-image-box img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.history-card:hover img {
+  transform: scale(1.1);
+}
+
+/* 📦 BODY */
+.history-card-body {
+  padding: 20px;
+}
+
+/* 🏷 BADGE */
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.badge.red {
+  background: rgba(239,68,68,0.2);
+  color: #ef4444;
+}
+
+.badge.green {
+  background: rgba(34,197,94,0.2);
+  color: #22c55e;
+}
+
+/* 🔤 TEXT */
+.history-card-body h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+
+.date {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 5px;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .history-page {
+    padding: 60px 20px;
+  }
+
+  .history-title {
+    font-size: 32px;
+  }
+
+  .history-grid {
+    gap: 20px;
+  }
+}

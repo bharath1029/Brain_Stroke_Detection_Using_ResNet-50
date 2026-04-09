@@ -1,0 +1,31 @@
+.footer {
+  margin-top: 100px;
+  background: #0f172a;
+  color: white;
+  padding: 35px 0;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.3);
+}
+
+/* Title */
+.footer h3 {
+  margin-bottom: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Text */
+.footer p {
+  opacity: 0.75;
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.footer {
+  background: #0f172a;
+  color: white;
+  padding: 40px 0;   /* increase height */
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}

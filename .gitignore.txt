@@ -1,0 +1,8 @@
+venv/
+Dataset/
+*.zip
+*.keras
+*.h5
+*.pt
+__pycache__/
+*.dll

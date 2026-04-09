@@ -1,0 +1,204 @@
+/* body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f6f8;
+} */
+
+
+/* LIVEPICSTYLES */
+
+
+
+.app-container {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.video-bg {
+  position:fixed;
+  top: px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; 
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.app-bg {
+  background-image: url("./assets/BG.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+.container {
+  padding: 20px;
+}
+button {
+  padding: 10px;
+  background: #1976d2;
+  color: white;
+  border: none;
+}
+
+
+/* Footer */
+
+/* html, body, #root {
+  height: 100%;
+}
+
+.app-container {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+  .upload-card {
+    width: 90%;
+  }
+
+  /* .navbar {
+    flex-direction: column;
+  } */
+}
+
+
+.logout-btn {
+  background: #ef4444;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+ html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.app-container {
+  min-height: 100vh;
+  display:flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+} 
+.footer {
+  margin-top: 0;
+} 
+.navbar{
+  /* margin-top: 0px;
+  height: 80px;
+} */
+/* /* Make routes/content grow */
+
+
+
+
+/* ---------- SIGNUP PAGE ---------- */
+
+/* .signup-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #111827, #1e3a8a);
+}
+
+.signup-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(25px);
+  padding: 45px;
+  width: 420px;
+  border-radius: 22px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+  color: white;
+  text-align: center;
+}
+
+.signup-card h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.signup-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+.signup-card button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(90deg,#3b82f6,#2563eb);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signup-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(59,130,246,0.4);
+} */
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* THIS makes content expand */
+.main-content {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+/* Footer stays at bottom */
+.footer {
+  margin-top: 300px;
+}
+
+.signin-btn, .signup-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-left: 10px;
+  background: #3b82f6;
+  color: white;
+}
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-left: 10px;
+}
